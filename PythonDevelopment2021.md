@@ -13,4 +13,4 @@
 
 ## Интерфейсная модель
 
-**{TODO: Нарисовать макет с тем как примерно будет выглядеть GUI}**
+![Interface model](https://user-images.githubusercontent.com/14982688/114796142-d8a1bc00-9d98-11eb-8c71-5f762ab7174b.png)
